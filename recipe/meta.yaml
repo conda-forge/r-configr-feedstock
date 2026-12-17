@@ -3,7 +3,7 @@
 
 package:
   name: r-configr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 73f1d74fcc0b12d761816a3a10ede85d4545d7a6120a77d2e2f4fb41a6e306c5
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
